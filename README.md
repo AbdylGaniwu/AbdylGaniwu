@@ -3,7 +3,7 @@ class Abdul_Ganiwu:
     def __init__(self):
         self.name = "Abdul Ganiwu"
         self.profession = "Student"
-        self.title = "ML/AI Engineer & Medical Research Enthusiast, "
+        self.title = "ML/AI Engineer & Bioinformatics Enthusias, "
         self.contact = "abdyl.ganiwu@gmail.com"
         self.linkedin = "https:/www.linkedin.com/in/abdul-ganiwu/"
         self.location = "Cincinnati, OH"
